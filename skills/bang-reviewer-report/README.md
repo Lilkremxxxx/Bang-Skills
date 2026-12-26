@@ -4,7 +4,7 @@ Skill cho Claude: soát, chấm điểm và sửa báo cáo, luận văn, đồ 
 
 ## Cài đặt
 
-**Claude Code:** giải nén, chép cả thư mục `bang-reviewer-report` vào:
+**Claude Code:** cài plugin theo README ở gốc repo, hoặc chép cả thư mục `bang-reviewer-report` vào:
 - Windows: `C:/Users/<tên bạn>/.claude/skills/`
 - macOS / Linux: `~/.claude/skills/`
 
@@ -16,7 +16,7 @@ Kiểm tra: `python scripts/measure.py --selftest` phải in ra `selftest ok`.
 
 ## Cách dùng
 
-- `/bang-reviewer-report đường/dẫn/main.tex`
+- `/bang-reviewer-report đường/dẫn/main.tex` (cài bằng plugin thì gõ `/bang-skills:bang-reviewer-report`)
 - "Soát và sửa report này cho tôi: ..."
 - "Chỉ review thôi, đừng sửa: ..."
 - "Sửa report theo góp ý của thầy trong file này: ..."
