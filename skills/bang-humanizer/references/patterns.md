@@ -1,6 +1,6 @@
 # AI writing patterns and their fixes
 
-English patterns are paraphrased from [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), read December 2026. That page describes what editors observed. It is not a rulebook, and people use every one of these patterns too. One hit means little; several in one paragraph is what readers notice. The Vietnamese phrases are this skill's own equivalents, not from Wikipedia.
+English patterns are paraphrased from [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), read December 2026. This file is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). That page describes what editors observed. It is not a rulebook, and people use every one of these patterns too. One hit means little; several in one paragraph is what readers notice. The Vietnamese phrases are this skill's own equivalents, not from Wikipedia.
 
 ## Content
 

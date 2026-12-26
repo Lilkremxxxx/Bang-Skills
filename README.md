@@ -56,4 +56,4 @@ Bang-Reviewer-Report needs Python 3.9 or newer. Reading PDFs also needs Poppler,
 
 The pattern list in Bang-Humanizer is paraphrased from [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing). Short example sentences in the report rules are quoted from two FPT University theses, UniGraspNet and FinSTAR, and marked as such.
 
-[Apache License 2.0](LICENSE)
+[Apache License 2.0](LICENSE), except `skills/bang-humanizer/references/patterns.md`, which adapts that Wikipedia page and is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
