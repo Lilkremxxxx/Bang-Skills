@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "bang-skills",
+  "description": "Writing skills for Claude: natural rewriting and report review.",
+  "owner": { "name": "Lilkremxxxx", "url": "https://github.com/Lilkremxxxx" },
+  "plugins": [
+    { "name": "bang-skills", "description": "Bang-Humanizer rewrites AI-sounding text without adding claims. Bang-Reviewer-Report reviews, scores and fixes academic reports.", "source": "./", "category": "productivity" }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "bang-skills",
+  "version": "1.0.0",
+  "description": "Bang-Humanizer rewrites AI-sounding text without adding claims. Bang-Reviewer-Report reviews, scores and fixes academic reports.",
+  "author": { "name": "Lilkremxxxx", "url": "https://github.com/Lilkremxxxx" },
+  "license": "Apache-2.0"
+}
