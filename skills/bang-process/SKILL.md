@@ -13,13 +13,14 @@ Reply in the user's language and explain each technical term once. Assume a solo
 
 ## Start
 
-1. **Companions.** Look in your list of available skills for names starting with `superpowers:` and `ecc:`. If either group is absent, read `references/companions.md` and follow it before anything else.
+1. **Companions.** Look in your list of available skills for names starting with `superpowers:` and `ecc:`. If either group is absent, do this turn's job with the "Without it" steps, then close the reply with the short offer in `references/companions.md`. Check and install first only when the user asks about plugins or setup.
 2. **Tracking file.** Read `PROCESS.md` in the project root. If there is none, create it from `templates/PROCESS.md`. If you cannot write files, show it in the reply.
 3. **Find the stage.**
    - The user says which stages are done: take their word, record "stated by user, <date>" as the evidence, and work on the stage they asked for.
    - They do not say: it is the earliest stage whose gate has no evidence.
    - Two moments need the evidence itself: writing application code for an idea nobody has tested (gate 1), and launching to real users (gate 8).
 4. **Open only that stage's reference file and do the job the user asked for in this turn.** An empty folder or a missing file does not hold back a plan, a test or a script: state your assumptions in a line and write it.
+   - A closed gate limits what gets built or launched. It does not hold back requirements, a plan, a design, a data model or a test: deliver those in full in the same reply, marked as a draft if an earlier gate is open, and put the verdict after them.
 5. **Write the gate verdict** once the stage's work is done.
 
 ## Stages
@@ -48,7 +49,7 @@ Also read, whenever they apply and whatever the stage:
 
 Stages 1 to 3 finish before application code starts. Validation that runs "in parallel with the MVP" arrives after the money is spent, so offer something smaller to test instead: an interview script, a landing page, a hand-run service, a clickable prototype. Stages 6 and 7 repeat per feature; 9 to 11 repeat per release.
 
-A school exercise or a tool only the user will use can skip the demand test in stage 1. Record it as WAIVED.
+For a school exercise, or a tool only the user will use, the demand test in stage 1 is WAIVED without asking. Note it in one line and go on to the work, code included.
 
 ## Gate verdict
 

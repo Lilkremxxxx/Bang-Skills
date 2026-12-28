@@ -23,9 +23,11 @@ Otherwise go by your list of available skills, then confirm with `claude plugin 
 
 The id may end in a different marketplace name (`superpowers@claude-plugins-official`, `superpowers@superpowers-dev`). Match on the part before `@`. One plugin can be missing while the other is present; report each one.
 
-## 2. Ask once, then act on the answer
+## 2. Offer once, after the work
 
-Name each missing plugin, where it comes from and what it changes, then let the user choose: both, Superpowers only, or neither. Installing third-party code is the user's decision, so wait for a yes even if they asked you to move fast.
+Unless the user asked about plugins or setup, the offer is the last thing in the reply, at most three lines, after the job is done with the fallback steps: which plugin is missing, what it would add, and "say yes and I will give you the install steps". The job never waits for the answer.
+
+When the user did ask what is installed or missing, or says yes to the offer, open the reply with one row per plugin: present or missing, where it comes from, what it changes, and **the install command itself** for each missing one. Then let them choose: both, one, or neither. Installing third-party code is the user's decision, so wait for a yes even if they asked you to move fast.
 
 Tell them before they choose:
 - Superpowers (`anthropics/claude-plugins-official`, by Jesse Vincent, MIT) adds a small set of skills and a hook at session start.
