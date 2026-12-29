@@ -96,16 +96,14 @@ In Claude Code you can also type the command, for example `/bang-skills:bang-pro
 
 ## How Bang-process works
 
-Eleven stages, each closed by a gate. A gate opens on evidence, and you make the decision. At the four red gates the agent stops and waits for you.
+Eleven stages, each closed by a gate. A gate opens on evidence, and you make the decision. At a 🛑 the agent stops and waits for you.
 
-```mermaid
-flowchart LR
-    A[1 Discovery]:::stop --> B[2 Requirements] --> C[3 UX/UI]:::stop --> D[4 Architecture]
-    D --> E[5 Foundation] --> F[6 Build] --> G[7 Testing]:::stop --> H[8 Ready to operate]:::stop
-    H --> I[9 Release] --> J[10 Monitoring] --> K[11 Maintenance]
-    K -. next version .-> A
-    classDef stop fill:#fde2e1,stroke:#c0392b,color:#611a15
-```
+| Phase | Stages |
+|---|---|
+| **Before any code** | 🛑 1. Discovery → 2. Requirements → 🛑 3. UX/UI |
+| **Build** | 4. Architecture → 5. Foundation → 6. Build → 🛑 7. Testing |
+| **Launch** | 🛑 8. Ready to operate → 9. Release |
+| **Run** | 10. Monitoring and incidents → 11. Maintenance → back to 1 for the next version |
 
 A few of the questions it asks before a launch: was a backup ever restored, was a rollback tried, can one user read another user's data, does an alert reach your phone?
 
