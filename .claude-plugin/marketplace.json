@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "bang-skills",
-  "description": "Skills for Claude: natural rewriting, report review, and taking a product from idea to production.",
+  "description": "Skills for Claude Code, Codex and Antigravity: natural rewriting, report review, and taking a product from idea to production.",
   "owner": { "name": "Lilkremxxxx", "url": "https://github.com/Lilkremxxxx" },
   "plugins": [
     { "name": "bang-skills", "description": "Bang-Humanizer rewrites AI-sounding text without adding claims. Bang-Reviewer-Report reviews, scores and fixes academic reports. Bang-process takes a product from idea to production and maintenance through evidence-based gates.", "source": "./", "category": "productivity" }

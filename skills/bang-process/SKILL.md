@@ -13,7 +13,7 @@ Reply in the user's language and explain each technical term once. Assume a solo
 
 ## Start
 
-1. **Companions.** Look in your list of available skills for names starting with `superpowers:` and `ecc:`. If either group is absent, do this turn's job with the "Without it" steps, then close the reply with the short offer in `references/companions.md`. Check and install first only when the user asks about plugins or setup.
+1. **Companions.** Look in your list of available skills for the companions, for example `superpowers:brainstorming` and `ecc:product-lens`. Some tools list them without the prefix (`brainstorming`, `product-lens`); that counts as present. If either group is absent, do this turn's job with the "Without it" steps, then close the reply with the short offer in `references/companions.md`. When the user asks what is installed or missing, or about setup, answer that first, with the install commands from that file.
 2. **Tracking file.** Read `PROCESS.md` in the project root. If there is none, create it from `templates/PROCESS.md`. If you cannot write files, show it in the reply.
 3. **Find the stage.**
    - The user says which stages are done: take their word, record "stated by user, <date>" as the evidence, and work on the stage they asked for.
@@ -70,7 +70,7 @@ Next action for you: ...
 
 ## Companion skills
 
-The stage files name one companion skill per job. When it is in your list of available skills, invoke it with the Skill tool, by its full name, **before** you start that job; naming it in the reply is not using it. Invoke that one only. Both plugins have their own plan, test-first and review flow, and running both doubles the work: Superpowers owns the coding loop, ECC is called for single jobs. If a named skill is missing, use the "Without it" steps beside it.
+The stage files name one companion skill per job. When it is in your list of available skills, load it **before** you start that job, with the Skill tool in Claude Code or the way your tool loads skills; naming it in the reply is not using it. Invoke that one only. Both plugins have their own plan, test-first and review flow, and running both doubles the work: Superpowers owns the coding loop, ECC is called for single jobs. If a named skill is missing, use the "Without it" steps beside it.
 
 ## Before you finish a turn
 

@@ -1,6 +1,6 @@
 {
   "name": "bang-skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Bang-Humanizer rewrites AI-sounding text without adding claims. Bang-Reviewer-Report reviews, scores and fixes academic reports. Bang-process takes a product from idea to production and maintenance through evidence-based gates.",
   "author": { "name": "Lilkremxxxx", "url": "https://github.com/Lilkremxxxx" },
   "license": "Apache-2.0"
